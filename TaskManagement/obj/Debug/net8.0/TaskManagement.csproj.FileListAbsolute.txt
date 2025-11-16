@@ -1,0 +1,15 @@
+/Users/samabir/Documents/Task Management/TaskManagement/bin/Debug/net8.0/TaskManagement
+/Users/samabir/Documents/Task Management/TaskManagement/bin/Debug/net8.0/TaskManagement.deps.json
+/Users/samabir/Documents/Task Management/TaskManagement/bin/Debug/net8.0/TaskManagement.runtimeconfig.json
+/Users/samabir/Documents/Task Management/TaskManagement/bin/Debug/net8.0/TaskManagement.dll
+/Users/samabir/Documents/Task Management/TaskManagement/bin/Debug/net8.0/TaskManagement.pdb
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/TaskManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/TaskManagement.AssemblyInfoInputs.cache
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/TaskManagement.AssemblyInfo.cs
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/TaskManagement.csproj.CoreCompileInputs.cache
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/TaskManagement.sourcelink.json
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/TaskManagement.dll
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/refint/TaskManagement.dll
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/TaskManagement.pdb
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/TaskManagement.genruntimeconfig.cache
+/Users/samabir/Documents/Task Management/TaskManagement/obj/Debug/net8.0/ref/TaskManagement.dll
